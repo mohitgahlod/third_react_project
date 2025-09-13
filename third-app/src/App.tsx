@@ -5,7 +5,7 @@ import './App.css'
 import Practice from './Component/header'
 function App() {
   const [count, setCount] = useState(0)
- 
+
 
   return (
 
@@ -25,13 +25,16 @@ function App() {
         <button onClick={() => setCount(count + 1)}>
           count ++
         </button>
-       
+
         <button onClick={() => setCount(count - 1)}>
           count --
         </button>
-       
+        <button onClick={() => setCount(count * 2)}>
+          count **
+        </button>
+
       </div>
-      
+
     </>
   )
 }
